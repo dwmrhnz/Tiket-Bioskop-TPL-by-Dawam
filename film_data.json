@@ -1,0 +1,65 @@
+[
+  {
+    "id": "F001",
+    "judul": "MAMAT THE MOVIE",
+    "studio": "Studio 1",
+    "jadwal": ["13:00", "16:00", "19:00"],
+    "harga": 45000
+  },
+  {
+    "id": "F002",
+    "judul": "CRUD JAYA",
+    "studio": "Studio 2",
+    "jadwal": ["14:00", "17:00", "20:00"],
+    "harga": 50000
+  },
+  {
+    "id": "F003",
+    "judul": "DASAR! PEMROGRAMAN",
+    "studio": "Studio 3",
+    "jadwal": ["15:00", "18:00", "21:00"],
+    "harga": 40000
+  },
+  {
+    "id": "F004",
+    "judul": "MAMAT VOL.2",
+    "studio": "Studio 2",
+    "jadwal": ["14:00", "17:00", "20:00"],
+    "harga": 50000
+  },
+  {
+    "id": "F005",
+    "judul": "AYYA 1998",
+    "studio": "Studio 3",
+    "jadwal": ["15:00", "18:00", "21:00"],
+    "harga": 40000
+  },
+  {
+    "id": "F006",
+    "judul": "NOVIA MAN 3",
+    "studio": "Studio 2",
+    "jadwal": ["14:00", "17:00", "20:00"],
+    "harga": 50000
+  },
+  {
+    "id": "F007",
+    "judul": "MAMAT: END GAME",
+    "studio": "Studio 3",
+    "jadwal": ["15:00", "18:00", "21:00"],
+    "harga": 40000
+  },
+  {
+    "id": "F008",
+    "judul": "CATATAN SI DAWAM",
+    "studio": "Studio 2",
+    "jadwal": ["14:00", "17:00", "20:00"],
+    "harga": 50000
+  },
+  {
+    "id": "F009",
+    "judul": "DASPROG THE FILM",
+    "studio": "Studio 3",
+    "jadwal": ["15:00", "18:00", "21:00"],
+    "harga": 40000
+  }
+]

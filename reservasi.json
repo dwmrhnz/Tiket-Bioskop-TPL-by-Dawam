@@ -1,0 +1,29 @@
+[
+    {
+        "kode_booking": "BOOK-dawamraihan-001",
+        "nama": "Dawam Raihan",
+        "film": "DASPROG THE FILM",
+        "studio": "Studio 3",
+        "tanggal_beli": "2025-11-24",
+        "jam_tayang": "15:00",
+        "kursi": [
+            "A1"
+        ],
+        "jumlah_tiket": 1,
+        "total_harga": 40000
+    },
+    {
+        "kode_booking": "BOOK-dawamraihan-002",
+        "nama": "Dawam Raihan",
+        "film": "AYYA 1998",
+        "studio": "Studio 3",
+        "tanggal_beli": "2025-11-26",
+        "jam_tayang": "15:00",
+        "kursi": [
+            "A1",
+            "A2"
+        ],
+        "jumlah_tiket": 2,
+        "total_harga": 80000
+    }
+]

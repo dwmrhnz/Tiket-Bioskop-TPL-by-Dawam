@@ -1,0 +1,50 @@
+{
+    "dawamraihan": {
+        "password": "dawam123",
+        "nama_lengkap": "Dawam Raihan",
+        "riwayat_pesanan": [
+            {
+                "kode_booking": "BOOK-dawamraihan-001",
+                "nama": "Dawam Raihan",
+                "film": "DASPROG THE FILM",
+                "studio": "Studio 3",
+                "tanggal_beli": "2025-11-24",
+                "jam_tayang": "15:00",
+                "kursi": [
+                    "A1"
+                ],
+                "jumlah_tiket": 1,
+                "total_harga": 40000
+            },
+            {
+                "kode_booking": "BOOK-dawamraihan-002",
+                "nama": "Dawam Raihan",
+                "film": "AYYA 1998",
+                "studio": "Studio 3",
+                "tanggal_beli": "2025-11-26",
+                "jam_tayang": "15:00",
+                "kursi": [
+                    "A1",
+                    "A2"
+                ],
+                "jumlah_tiket": 2,
+                "total_harga": 80000
+            }
+        ]
+    },
+    "ayya": {
+        "password": "ayya123",
+        "nama_lengkap": "Ayya",
+        "riwayat_pesanan": []
+    },
+    "novia": {
+        "password": "novi123",
+        "nama_lengkap": "Novia",
+        "riwayat_pesanan": []
+    },
+    "d": {
+        "password": "d",
+        "nama_lengkap": "d",
+        "riwayat_pesanan": []
+    }
+}
